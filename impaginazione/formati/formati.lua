@@ -31,7 +31,7 @@ function Table(t)
   for i = 1, #h do
     m[i] = utf8.len(S(h[i].contents)) or 1
     for _, x in ipairs(corpo) do m[i] = math.max(m[i], utf8.len(S(x.cells[i].contents)) or 0) end
-    m[i] = math.min(math.max(m[i], 6) + 7, 60); tot = tot + m[i]
+    m[i] = math.min(math.max(m[i], 6) + 11, 64); tot = tot + m[i]
   end
   for i = 1, #h do t.colspecs[i] = { t.colspecs[i][1], m[i] / tot } end
   return t
