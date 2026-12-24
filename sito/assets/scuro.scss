@@ -1,0 +1,11 @@
+/*-- scss:defaults --*/
+$web-font-path: false;
+$body-bg: #141c28;
+$body-color: #e6eaef;
+
+/*-- scss:rules --*/
+body { --segno: #8cc4d6; --riga: #1d2838; --bordo: #35445a; --ink: #4a5b73; --carta: #141c28; }
+body.m-faserquest, .arancione { --segno: #ffa266; --riga: #2a211f; --bordo: #5a3b2a; }
+body.m-faserparty, .legno { --segno: #dba878; --riga: #29231f; --bordo: #54402f; }
+.navbar { border-bottom: 1px solid #35445a; }
+.nav-footer { border-top: 1px solid #35445a; }

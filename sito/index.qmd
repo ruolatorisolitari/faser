@@ -1,0 +1,72 @@
+---
+pagetitle: "FASER, l'emulatore di game master in italiano"
+description: "Framework per Avventure Solitarie Emergenti di Ruolo: gioca di ruolo in solitario o senza master, con qualsiasi regolamento."
+page-layout: custom
+sidebar: false
+toc: false
+format-links: false
+body-classes: casa
+---
+
+::: {.eroe}
+::: {.dentro}
+::: {.parole}
+# [FASER!]{.nascosto}![](assets/logo.svg){.logo fig-alt="FASER!"}
+
+[Framework per Avventure Solitarie Emergenti di Ruolo]{.motto}
+
+L'emulatore di game master in italiano, con licenza aperta. Risponde alle domande sul mondo, muove i PNG e porta la storia dove non l'avresti portata da solo. Si usa in solitario o in gruppo senza master, con qualsiasi regolamento.
+
+[Leggi il manuale](manuali/faser/introduzione.md){.bottone} [Vai all'Oracolo](manuali/faser/l-oracolo.md){.bottone .vuoto}
+:::
+
+![](assets/copertina.jpg){.copertina fig-alt="Copertina di FASER 2.0: una persona al tavolo scrive su un quaderno, e dalla finestra si affaccia un drago."}
+:::
+:::
+
+::: {.dentro .corpo}
+
+## Tre manuali
+
+::: {.manuali}
+::: {.manuale .petrolio}
+![](assets/faser.jpg){fig-alt="Un quaderno aperto sul davanzale; fuori, una strada si divide verso tre luci."}
+
+### [FASER](manuali/faser/introduzione.md)
+
+L'Oracolo a sei risultati, i Colpi di scena, le tecniche di gioco e trenta tabelle da 100 voci per PNG, luoghi, creature e avventure. Basta da solo.
+:::
+
+::: {.manuale .arancione}
+![](assets/faserquest.jpg){fig-alt="Un avventuriero balza da un dado e incrocia la spada con un artiglio."}
+
+### [FASERQuest](manuali/faserquest/introduzione.md)
+
+Un regolamento d100 leggero che parla la stessa lingua dell'Oracolo, se non ne hai già uno preferito.
+:::
+
+::: {.manuale .legno}
+![](assets/faserparty.jpg){fig-alt="Tre compagni immaginari discutono al tavolo accanto a una sedia vuota."}
+
+### [FASERParty](manuali/faserparty/introduzione.md)
+
+Compagni che accettano, discutono e fanno di testa loro, come se ognuno avesse un giocatore.
+:::
+:::
+
+## Da tenere aperto mentre giochi
+
+- [Scheda riassuntiva di FASER](manuali/faser/scheda-riassuntiva.md)
+- [Presagi](manuali/faser/l-oracolo.md#presagi)
+- [Generatori di PNG](manuali/faser/generatore-di-png.md), [luoghi](manuali/faser/generatore-di-luoghi.md), [creature](manuali/faser/generatore-di-creature.md) e [avventure](manuali/faser/generatore-di-avventure.md)
+- [Scheda riassuntiva di FASERQuest](manuali/faserquest/scheda-riassuntiva.md)
+- [Scheda riassuntiva di FASERParty](manuali/faserparty/scheda-riassuntiva.md)
+
+Serve solo un dado percentuale.
+
+## La comunità
+
+FASER è nato nel gruppo dei Ruolatori Solitari. Per domande, consigli e resoconti di gioco, unisciti al [gruppo Telegram](https://t.me/ruolatorisolitari). Trovi FASER anche su [itch.io](https://ruolatorisolitari.itch.io/faser).
+
+[Copertina e illustrazioni generate con Seedream 5.5.]{.crediti}
+:::

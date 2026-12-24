@@ -1,0 +1,122 @@
+/*-- scss:defaults --*/
+$web-font-path: false; // font locali, nessuna richiesta a Google
+// Trade dress di FASER 2.0: vedi impaginazione/TRADE-DRESS.md
+$font-family-sans-serif: "Fira Sans", system-ui, sans-serif;
+$font-family-base: "Fira Sans", system-ui, sans-serif;
+$headings-font-family: "Passion One", "Fira Sans", sans-serif;
+$headings-font-weight: 400;
+$navbar-bg: #141c28;
+$navbar-fg: #ffffff;
+$navbar-hl: #ffe400;
+$footer-bg: #141c28;
+$footer-fg: #d5dbe3;
+
+/*-- scss:rules --*/
+@font-face { font-family: "Fira Sans"; font-weight: 400; font-display: swap; src: url("/assets/font/fira-400.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url("/assets/font/fira-400i.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans"; font-weight: 700; font-display: swap; src: url("/assets/font/fira-700.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans Cnd"; font-weight: 400; font-display: swap; src: url("/assets/font/firac-400.woff2") format("woff2"); }
+@font-face { font-family: "Passion One"; font-weight: 400; font-display: swap; src: url("/assets/font/passion-400.woff2") format("woff2"); }
+
+// --tinta: fasce e testate; --segno: titoli e link sulla pagina
+body { --tinta: #1f4a63; --segno: #1f4a63; --riga: #eef3f6; --bordo: #cfd8df; --ink: #141c28; --carta: #fff; }
+body.m-faserquest, .arancione { --tinta: #a8430f; --segno: #a8430f; --riga: #fbf1ea; --bordo: #ecd3c4; }
+body.m-faserparty, .legno { --tinta: #5f3d28; --segno: #7a4e30; --riga: #f7f1ec; --bordo: #e0d1c5; }
+
+main { line-height: 1.6; }
+:is(main, .dentro) a:not(.bottone) { color: var(--segno); text-decoration: underline; text-underline-offset: .15em; }
+:is(main, .dentro) :is(h2, h3, h4) { color: var(--segno); border: 0; line-height: 1.1; opacity: 1; font-weight: 400 !important; }
+:is(main, .dentro) h2 { font-size: 1.9rem; margin-top: 2.6rem; }
+:is(main, .dentro) h3 { font-size: 1.45rem; margin-top: 2rem; }
+
+// testata di capitolo: fascia di colore, titolo giallo
+#title-block-header.quarto-title-block { background: var(--tinta); border-bottom: 5px solid #ffe400; padding: 2.2rem 1.4rem 1.1rem; margin: 1rem 0 2rem; }
+#title-block-header h1.title { color: #ffe400; font-weight: 400; font-size: clamp(2rem, 7vw, 3rem); line-height: 1; margin: 0; text-shadow: 2px 2px 0 #141c28; }
+#title-block-header .quarto-title-breadcrumbs { display: none !important; }
+#title-block-header .quarto-title-meta { display: none; }
+
+.navbar-logo { max-height: 34px; }
+.navbar { min-height: 60px; background-image: none; }
+.navbar .nav-link { font-weight: 700; }
+// voce attiva: segue il manuale della pagina (Quarto confonde le tre Introduzioni)
+.navbar-nav .nav-link.active { color: #fff !important; }
+@each $m, $n in (faser: 1, faserquest: 2, faserparty: 3) {
+  body.m-#{$m} .navbar-nav.me-auto .nav-item:nth-child(#{$n}) .nav-link { color: #ffe400 !important; }
+}
+.nav-footer { border: 0; a { color: #ffe400; } }
+.sidebar-item-section > .sidebar-item-container > .sidebar-item-text { font-weight: 700; }
+.sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar nav[role="doc-toc"] ul > li > a:hover { color: var(--segno) !important; border-left-color: var(--segno); }
+div.sidebar-item-container .active { color: var(--segno); font-weight: 700; }
+
+// tabelle
+.tab { overflow-x: auto; margin: 1.2rem 0 1.6rem; }
+:is(main, .dentro) table { font-family: "Fira Sans Cnd", "Fira Sans", sans-serif; margin: 0; width: 100%; border: 0; color: inherit; }
+:is(main, .dentro) table thead th { background: var(--tinta); color: #fff; font-weight: 700; border: 0; vertical-align: bottom; }
+:is(main, .dentro) table :is(td, th) { padding: .35rem .65rem; border: 0; }
+:is(main, .dentro) table tbody tr { background: transparent; border: 0; }
+:is(main, .dentro) table tbody tr:nth-child(odd) { background: var(--riga); }
+:is(main, .dentro) table tbody td { background: transparent; box-shadow: none; color: inherit; }
+.tab tbody td:first-child { white-space: nowrap; font-weight: 700; }
+
+.d100 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.2rem; margin: 1.2rem 0 1.6rem; font-size: .95rem; }
+.d100 table :is(td, th) { padding: .2rem .55rem; line-height: 1.3; }
+.d100 td:first-child, .d100 th:first-child { width: 3.2rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.d100 td:first-child { color: var(--segno); }
+@media (max-width: 600px) {
+  .d100 { grid-template-columns: 1fr; }
+  .d100 > div + div thead { display: none; }
+}
+
+// Oracolo: dalla notte (No, e) alla luce (Sì, e)
+.oracolo table { text-align: center; }
+:is(main, .dentro) .oracolo table :is(td, th) { vertical-align: middle; }
+.oracolo table tbody td { white-space: nowrap; font-variant-numeric: tabular-nums; border-bottom: 2px solid var(--carta) !important; }
+.oracolo table :is(td, th):first-child { text-align: left !important; }
+.oracolo table :is(td, th):not(:first-child) { text-align: center !important; }
+$notte: #1b2a3d, #2b4a63, #3f7087, #9cc3cf, #ffe99a, #ffe400;
+@for $i from 1 through 6 {
+  .oracolo table :is(thead th, tbody td):nth-child(#{$i + 1}) { background: nth($notte, $i) !important; color: if($i < 4, #fff, #141c28) !important; }
+}
+@media (max-width: 600px) {
+  .oracolo table { font-size: .78rem; }
+  :is(main, .dentro) .oracolo table :is(td, th) { padding: .4rem .12rem; }
+  :is(main, .dentro) .oracolo table :is(td, th):first-child { padding-left: .35rem; white-space: normal; line-height: 1.15; }
+}
+.liste td { border: 1px solid var(--bordo) !important; height: 2rem; }
+
+// esempi: vignetta con linguetta
+.esempio { position: relative; border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--tinta); background: var(--riga); padding: 1.5rem 1.1rem .4rem; margin: 2.2rem 5px 2.2rem 0; }
+.esempio::before { content: "Esempio"; position: absolute; top: -1rem; left: .8rem; background: #ffe400; color: #141c28; border: 2px solid #141c28; font-family: "Passion One", sans-serif; padding: 0 .6rem; line-height: 1.6; }
+
+// pagina iniziale
+.nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.casa .dentro { max-width: 1080px; margin: 0 auto; padding: 0 1.3rem; }
+.casa .eroe .dentro { padding-top: 2.5rem; }
+.eroe { background: #1b2a3d; color: #fff; border-bottom: 6px solid #ffe400; padding: 0 0 3rem; font-size: 1.1rem;
+  .dentro { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; padding-top: 3rem; align-items: center; }
+  h1 { margin: 0 0 .8rem; border: 0; }
+  p { margin-bottom: 1rem; }
+  .logo { width: min(100%, 400px); }
+  .motto { font-weight: 700; font-size: 1.3rem; line-height: 1.3; }
+  .copertina { width: 100%; max-width: 340px; display: block; margin: 0 auto; border: 3px solid #141c28; box-shadow: 8px 8px 0 #141c28; }
+}
+:is(main, .dentro) .bottone, .bottone { display: inline-block; background: #ffe400; color: #141c28; font-weight: 700; padding: .6rem 1.1rem; border: 2px solid #ffe400; text-decoration: none; margin: .5rem .5rem 0 0;
+  &.vuoto { background: transparent; color: #ffe400; }
+  &:is(:hover, :focus-visible) { background: #fff; border-color: #fff; color: #141c28; }
+}
+.manuali { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; margin-top: 1.2rem; }
+.manuale { border-top: 6px solid var(--tinta); background: var(--riga); position: relative;
+  p, h3 { margin: 1rem; }
+  > p:first-child { margin: 0; }
+  img { width: 100%; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+  :is(main, .dentro) & h3 { margin: 1rem 1rem .4rem; font-size: 1.7rem; }
+  h3 a { text-decoration: none !important; }
+  h3 a::after { content: ""; position: absolute; inset: 0; }
+}
+.casa .corpo { padding-bottom: 3rem; }
+.crediti { font-size: .85rem; opacity: .8; }
+@media (max-width: 767px) {
+  .eroe { .dentro { grid-template-columns: 1fr; gap: 2rem; } .copertina { max-width: 240px; } }
+  .manuali { grid-template-columns: 1fr; }
+}
+@media print { .liste td { height: 2.4rem; } }
