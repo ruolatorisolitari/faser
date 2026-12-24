@@ -1,22 +1,27 @@
 # File libro di md-typst-book. Riferimento delle chiavi:
 # https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md
+# FASER 2.0: un volume con FASER, FASERQuest e FASERParty.
 title: FASER
 subtitle: "Framework per Avventure Solitarie Emergenti di Ruolo"
 author: Roberto Bisceglie
 year: 2026
 lang: it
-source: ../../testi/faser.md
-theme: plain
+source:
+  - aperture/faser.md
+  - ../../testi/faser.md
+  - aperture/faserquest.md
+  - ../../testi/faserquest.md
+  - aperture/faserparty.md
+  - ../../testi/faserparty.md
+  - aperture/appendici.md
+  - ../../testi/appendici.md
+themes: [../temi]
+theme: faser
 trim: [6in, 9in]
 bleed: 0.125in
 credits: |
-  Testi: Roberto Bisceglie.
+  Testi: Roberto Bisceglie. FASERQuest è adattato da Hack100 (Release 1.03) di Joe Carruthers, CC BY-SA 4.0.
 license: |
-  Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
-  Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
-  Per leggere una copia della licenza visita
-  creativecommons.org/licenses/by-sa/4.0/.
+  Quest'opera è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0). creativecommons.org/licenses/by-sa/4.0/
 options:
-  contents_title: Sommario
-  contents_depth: 1
-  justify: false
+  versione: "2.0"

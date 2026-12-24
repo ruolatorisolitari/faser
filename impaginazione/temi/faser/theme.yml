@@ -1,16 +1,17 @@
 description: Trade dress di FASER 2.0 (stanza e finestra; inchiostro, notte, giallo), 6 x 9 in
 # Valori di base; il file libro può cambiarli sotto `options`.
 options:
-  colore: true              # false: tutto in grigio, per l'interno di stampa in bianco e nero
+  colore: true              # false: tutto in grigio
+  stampa_a_colori: false    # l'edizione di stampa (--print) esce in grigio
   corpo: 10pt               # Fira Sans
-  interlinea: 5.4pt
-  spazio_paragrafi: 9pt
+  interlinea: 5.1pt
+  spazio_paragrafi: 8.2pt
   margini:
     inside: 0.72in
     outside: 0.55in
     top: 0.62in
-    bottom: 0.86in        # il folio resta a 0.41 in dal taglio (minimo KDP 0.375)
-  fascia: 104pt             # altezza della fascia dei capitoli, dal taglio
+    bottom: 0.92in        # il folio resta a 0.42 in dal taglio (minimo KDP 0.375)
+  fascia: 88pt              # altezza della fascia dei capitoli, dal taglio
   versione: "2.0"
   frontespizio: true
   sommario: true

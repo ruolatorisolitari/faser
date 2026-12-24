@@ -21,13 +21,14 @@
   faser: (tinta: rgb("#1f4a63"), vivo: rgb("#3f879e"), velo: rgb("#e3f1f4")),
   faserquest: (tinta: rgb("#a8430f"), vivo: rgb("#ee7a22"), velo: rgb("#fdeee0")),
   faserparty: (tinta: rgb("#5f3d28"), vivo: rgb("#a8713f"), velo: rgb("#f5ebdf")),
+  appendici: (tinta: rgb("#1b2a3d"), vivo: rgb("#5b7088"), velo: rgb("#e9edf1")),
 )
 #let grigi = (tinta: luma(38), vivo: luma(120), velo: luma(238))
 #let c(k) = if _colore.get() { tavolozza.at(_libro.get()).at(k) } else { grigi.at(k) }
 #let luce() = if _colore.get() { giallo } else { white }
 #let scuro() = if _colore.get() { notte } else { luma(25) }
 
-#let nome-libro = (faser: "FASER", faserquest: "FASERQuest", faserparty: "FASERParty")
+#let nome-libro = (faser: "FASER", faserquest: "FASERQuest", faserparty: "FASERParty", appendici: "FASER")
 #let horizontalrule = none
 
 // --- Folio: il numero nell'esagono di un d20 --------------------------------
@@ -37,6 +38,9 @@
 })
 #let piede = context {
   let p = here().page()
+  // la pagina bianca prima dell'apertura di un libro resta bianca
+  let pag(l) = query(l).map(x => x.location().page())
+  if pag(<fine-libro>).zip(pag(<inizio-libro>)).any(((a, b)) => a < p and p < b) { return }
   let chs = query(heading.where(level: 1)).filter(h => h.location().page() <= p)
   let cap = if chs.len() > 0 { chs.last().body } else { [] }
   set text(font: stretto, size: 8pt, fill: c("tinta"))
@@ -46,12 +50,20 @@
   else { grid(columns: (1fr, 26pt), gutter: 7pt, align(right + horizon, cap), f) }
 }
 
+// Titolo di un libro nei segnalibri e nel sommario, senza stampa sulla pagina.
+#let _segna(t) = { show heading: none; heading(level: 1, outlined: false, bookmarked: true, t) }
+// Le appendici tornano ai colori di FASER.
+#let appendici = { pagebreak(weak: true); _libro.update("appendici"); _segna("Appendici") }
+
 // --- Aperture ---------------------------------------------------------------
 // Apertura di un libro: pagina intera al vivo. `arte`: immagine a tutta
 // finestra (percorso dalla radice della compilazione), o niente.
 #let libro(id, titolo, motto, testo-breve, arte: none) = {
+  [#metadata(none) <fine-libro>]
   pagebreak(weak: true, to: "odd")
+  [#metadata(none) <inizio-libro>]
   _libro.update(id)
+  _segna(titolo)
   page(header: none, footer: none, margin: 0pt, context {
     let m = meta.get()
     let (tw, th) = m.trim
@@ -100,7 +112,7 @@
     place(polygon(fill: white.transparentize(91%), (tw * 0.56, 0pt), (tw * 0.74, 0pt), (tw * 0.6, h + m.bleed), (tw * 0.42, h + m.bleed)))
     place(polygon(fill: white.transparentize(93%), (tw * 0.79, 0pt), (tw * 0.85, 0pt), (tw * 0.71, h + m.bleed), (tw * 0.65, h + m.bleed)))
   })
-  let corpo(f) = block(width: tw - mg.inside - mg.outside, par(justify: false, leading: 3pt,
+  let corpo(f) = block(width: tw - mg.inside - mg.outside, par(justify: false, leading: 7pt,
     text(font: titoli, weight: "bold", size: 32pt, fill: f, hyphenate: false, top-edge: "cap-height", bottom-edge: "baseline", it.body)))
   let alto = measure(corpo(white)).height
   let y = h - mg.top - alto - 16pt
@@ -129,7 +141,7 @@
   let su = (white, white, white, inchiostro, inchiostro, inchiostro)
   set text(font: stretto, size: 9.4pt)
   set par(justify: false)
-  table(columns: (1.55fr,) + (1fr,) * 6, inset: (x: 5pt, y: 6pt), align: (x, y) => if x == 0 { left + horizon } else { center + horizon },
+  table(columns: (84pt,) + (1fr,) * 6, inset: (x: 5pt, y: 6pt), align: (x, y) => if x == 0 { left + horizon } else { center + horizon },
     stroke: (x, y) => (paint: inchiostro, thickness: 0.8pt),
     fill: (x, y) => if y == 0 { if x == 0 { inchiostro } else { toni.at(x - 1) } } else if x > 0 { toni.at(x - 1).transparentize(if x < 4 { 82% } else { 62% }) },
     ..testa.enumerate().map(((i, t)) => text(font: titoli, size: 11pt, fill: if i == 0 { white } else { su.at(i - 1) }, t)),
@@ -138,30 +150,48 @@
 
 // Tabella d100 su una pagina intera: titolo, descrizione e le 100 voci in due
 // colonne. Voci lunghe: una colonna sola, 50 voci a pagina.
-#let _d100(voci, da, corpo) = context {
+#let _d100(voci, corpo, riga: 9.55pt) = layout(z => context {
   set text(font: stretto, size: corpo, hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
   set par(justify: false)
-  let riga = 9.65pt
+  let posto = z.width - 26pt
+  // una voce troppo larga si stringe, non va a capo
+  let entra(v) = { let w = measure(text(font: stretto, size: corpo, v)).width; if w > posto { text(size: corpo * (posto / w), v) } else { v } }
   block(width: 100%, stroke: (top: 1.4pt + inchiostro, bottom: 1.4pt + inchiostro), above: 0pt, below: 0pt,
     stack(..voci.enumerate().map(((i, v)) => block(width: 100%, height: riga, above: 0pt, below: 0pt,
       fill: if calc.even(calc.quo(i, 5)) { c("velo") },
       inset: (x: 4pt), align(left + horizon, {
-        box(width: 17pt, text(font: titoli, size: corpo + 0.8pt, fill: c("tinta"), v.at(0))); v.at(1)
+        box(width: 17pt, text(font: titoli, size: corpo + 0.8pt, fill: c("tinta"), v.at(0))); entra(v.at(1))
       })))))
-}
-#let tavola(titolo, intro, voci, lunga: false, segue: none) = {
+})
+#let tavola(titolo, intro, voci, lunga: false, segue: none, gruppo: none) = {
   pagebreak(weak: true)
+  // il titolo del generatore toglie spazio: righe un po' più strette
+  let riga = if gruppo != none { 9.05pt } else { 9.55pt }
+  if gruppo != none { gruppo }
   titolo
   if intro != none { block(above: 7pt, below: 9pt, intro) }
   if lunga {
-    _d100(voci.slice(0, 50), 1, 8.6pt)
+    _d100(voci.slice(0, 50), 8.6pt, riga: riga)
     pagebreak()
     block(above: 0pt, below: 9pt, context text(font: titoli, size: 14pt, fill: c("tinta"), [#segue, da 51 a 00]))
-    _d100(voci.slice(50), 51, 8.6pt)
+    _d100(voci.slice(50), 8.6pt)
   } else {
-    grid(columns: (1fr, 1fr), column-gutter: 14pt, _d100(voci.slice(0, 50), 1, 8.4pt), _d100(voci.slice(50), 51, 8.4pt))
+    grid(columns: (1fr, 1fr), column-gutter: 14pt, _d100(voci.slice(0, 50), 8.4pt, riga: riga), _d100(voci.slice(50), 8.4pt, riga: riga))
   }
 }
+
+// Il paragrafo che introduce una tabella resta con la tabella.
+#let lega(x) = block(sticky: true, above: 9pt, below: 9pt, x)
+
+// Scheda delle liste, da fotocopiare: cinque caselle per il contatore.
+#let scheda-liste(n) = context block(above: 6pt, below: 10pt, width: 100%, {
+  let tinta = c("tinta")
+  let caselle = stack(dir: ltr, spacing: 3pt, ..range(5).map(_ => rect(width: 8pt, height: 8pt, stroke: 0.9pt + inchiostro)))
+  table(columns: (20pt, 1fr, 1fr, 62pt, 1fr), rows: (19pt,) + (36.5pt,) * n, inset: 4pt, align: center + horizon,
+    stroke: 0.8pt + inchiostro, fill: (x, y) => if y == 0 { tinta },
+    ..([N.], [PNG], [Eventi], [Contatore], [Luoghi]).map(_testa),
+    ..range(n).map(i => (text(font: titoli, size: 12pt, fill: tinta, str(i + 1)), [], [], caselle, [])).flatten())
+})
 
 // Esempio: una vignetta, contorno a inchiostro e ombra netta.
 #let vignetta(corpo) = context block(above: 23pt, below: 16pt, breakable: true, width: 100% - 4pt, {
@@ -185,8 +215,21 @@
 })
 #let sommario(m) = page(header: none, footer: none, context {
   block(below: 16pt, text(font: titoli, weight: "bold", size: 26pt, fill: scuro())[Sommario])
-  set text(size: 9.6pt)
-  outline(title: none, depth: 1, indent: 0pt)
+  // libri e capitoli; i libri sono i titoli segnati da _segna
+  let voci = query(heading.where(level: 1))
+  let col = ("FASER": "faser", "FASERQuest": "faserquest", "FASERParty": "faserparty", "Appendici": "appendici")
+  let ult = "faser"
+  set par(spacing: 0pt, justify: false)
+  for h in voci {
+    let n = counter(page).at(h.location()).first()
+    if not h.outlined {
+      ult = col.at(if type(h.body) == str { h.body } else { h.body.text })
+      block(above: 11pt, below: 5pt, link(h.location(), text(font: titoli, weight: "bold", size: 14pt,
+        fill: if _colore.get() { tavolozza.at(ult).tinta } else { black }, h.body)))
+    } else {
+      block(above: 0pt, below: 4.6pt, link(h.location(), text(size: 9.6pt, [#h.body #box(width: 1fr, inset: (x: 3pt), repeat(gap: 2pt)[.]) #n])))
+    }
+  }
   place(bottom + left, block(width: 92%, {
     set text(font: stretto, size: 8pt); set par(justify: false, spacing: 5pt, leading: 3.4pt)
     [*#m.full_title #m.options.versione*, © #m.year #m.author]
@@ -200,25 +243,25 @@
 #let book(m, body) = {
   setup(m)
   let o = m.options
-  _colore.update(o.colore)
+  _colore.update(o.colore and (m.edition == "digital" or o.stampa_a_colori))
   let (tw, th) = m.trim
   let b = m.bleed
   let g = o.margini
   set document(title: m.full_title, author: if m.author != none { m.author } else { () })
   set page(width: tw + b, height: th + 2 * b,
     margin: (inside: g.inside, outside: g.outside + b, top: g.top + b, bottom: g.bottom + b),
-    footer-descent: 6pt, footer: piede)
+    footer-descent: 10pt, footer: piede)
   set text(font: testo, size: o.corpo, lang: m.lang, hyphenate: false, fill: inchiostro)
   set par(justify: false, leading: o.interlinea, spacing: o.spazio_paragrafi)
-  set list(marker: context box(width: 5pt, height: 5pt, baseline: -1.2pt, polygon(fill: c("vivo"), (2.5pt, 0pt), (5pt, 2.5pt), (2.5pt, 5pt), (0pt, 2.5pt))), indent: 2pt, body-indent: 6pt, spacing: 5.6pt)
-  set enum(indent: 0pt, body-indent: 6pt, spacing: 5.6pt, numbering: n => context text(font: titoli, size: 11.5pt, fill: c("tinta"), str(n)))
+  set list(marker: context box(width: 5pt, height: 5pt, baseline: -1.2pt, polygon(fill: c("vivo"), (2.5pt, 0pt), (5pt, 2.5pt), (2.5pt, 5pt), (0pt, 2.5pt))), indent: 2pt, body-indent: 6pt, spacing: 4.9pt)
+  set enum(indent: 0pt, body-indent: 6pt, spacing: 4.9pt, numbering: n => context text(font: titoli, size: 11.5pt, fill: c("tinta"), str(n)))
   show heading: set text(hyphenate: false)
   show heading.where(level: 1): it => {
     pagebreak(weak: true)
     _fascia(it)
     v(o.fascia - g.top + 20pt)
   }
-  show heading.where(level: 2): it => context block(above: 17pt, below: 8pt, sticky: true, width: 100%, {
+  show heading.where(level: 2): it => context block(above: 15pt, below: 7pt, sticky: true, width: 100%, {
     set par(leading: 3pt)
     text(font: titoli, weight: "bold", size: 18.5pt, fill: c("tinta"), it.body)
   })

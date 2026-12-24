@@ -48,7 +48,8 @@ jobs:
           md-typst-book build "impaginazione/libri/$id.yml" -o "out/${id}_interno_digitale.pdf"
           md-typst-book build --print "impaginazione/libri/$id.yml" -o "out/${id}_interno_stampa.pdf" 2> kdp.log || { cat kdp.log; exit 1; }
           cat kdp.log
-          if grep -qi "^KDP margins" kdp.log; then echo "::error::testo dentro i margini KDP, vedi il log"; exit 1; fi
+          # fasce e aperture arrivano al dorso di proposito ("inside 0.000"); il resto è un errore
+          if grep -i "^KDP margins" kdp.log | grep -qv "inside 0.000 in"; then echo "::error::testo dentro i margini KDP, vedi il log"; exit 1; fi
           pages=$(pdfinfo "out/${id}_interno_stampa.pdf" | awk '/^Pages/{print $2}')
           if [ $((pages % 2)) -ne 0 ]; then echo "::error::numero di pagine dispari ($pages)"; exit 1; fi
       - name: Crea o aggiorna la release

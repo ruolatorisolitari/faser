@@ -1,25 +1,12 @@
-# Stato redazionale dei titoli. Stati, in ordine:
+# Stato redazionale. Stati, in ordine:
 # bozza, revisione, impaginazione, pronto, pubblicato.
 # Aggiornalo nello stesso commit che cambia lo stato di un titolo.
 
 titoli:
   - id: faser
     titolo: FASER
-    sorgente: testi/faser.md
+    comprende: [FASER, FASERQuest, FASERParty]
+    sorgenti: [testi/faser.md, testi/faserquest.md, testi/faserparty.md, testi/appendici.md]
     libro: faser
-    versione: "1.3"
-    stato: revisione
-
-  - id: faserparty
-    titolo: FASERParty
-    sorgente: testi/faserparty.md
-    libro: faserparty
-    versione: "1.0"
-    stato: revisione
-
-  - id: faserquest
-    titolo: FASERQuest
-    sorgente: testi/faserquest.md
-    libro: faserquest
-    versione: ""   # il documento non indica una versione
-    stato: revisione
+    versione: "2.0"
+    stato: impaginazione

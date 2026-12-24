@@ -1,7 +1,7 @@
 ---
 title: "FASERParty"
 subtitle: "Emulatore di giocatori per FASER"
-version: "1.0 (bozza)"
+version: "2.0"
 ---
 
 # Introduzione
@@ -41,6 +41,8 @@ Indica quanto il compagno segue i piani del PG. Ogni livello corrisponde a una r
 | Solitario | Molto improbabile |
 
 Dopo una scena in cui il PG ha aiutato o danneggiato il compagno in modo evidente, puoi spostare la Collaborazione di un livello verso l'alto o verso il basso.
+
+{{< pagebreak >}}
 
 ## Archetipi
 
@@ -259,11 +261,3 @@ Dettaglio non chiaro: tabella Fuori dal combattimento del tratto più alto.
 **In combattimento.** Diplomazia senza nessuno disposto ad ascoltare: tabella di Strategia.
 
 **Imprevisto.** Doppio nell'Accordo o nell'Approccio: tira un'Azione sui Presagi. Nel tiro di Azione il doppio non conta. Nessun Colpo di scena. Le prove del regolamento seguono le loro regole.
-
-# Riconoscimenti
-
-FASERParty è un'estensione di FASER. Usa l'Oracolo, i Presagi, il Tono della conversazione e il Generatore di PNG di FASER. Le regole di combattimento citate sono quelle di FASERQuest.
-
-# Licenza
-
-© 2026 Roberto Bisceglie. Quest'opera è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita creativecommons.org/licenses/by-sa/4.0/.

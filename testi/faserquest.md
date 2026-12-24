@@ -1,6 +1,7 @@
 ---
 title: "FASERQuest"
 subtitle: "Regolamento d100 per FASER"
+version: "2.0"
 ---
 
 # Introduzione
@@ -87,6 +88,8 @@ Non c'è una regola di ingombro a peso. Per ogni oggetto scrivi dove lo porta: a
 
 Dai un nome al personaggio. È pronto.
 
+{{< pagebreak >}}
+
 ## Esempio: Irene
 
 Concetto: *cartografa della gilda che vuole disegnare la mappa delle terre oltre il Passo del Corvo.*
@@ -149,9 +152,11 @@ In una prova il doppio dà un "e", mai un Colpo di scena.
 
 Più alto è il tiro, migliore è il successo: un tiro basso riesce di poco. Tra i fallimenti vale il contrario: più il tiro è vicino al valore, più il fallimento è lieve. Per questo il "ma" dei successi sta in fondo (01-10) e quello dei fallimenti subito sopra il valore.
 
-**Esempio.** Il Passo del Corvo è chiuso. Irene studia una vecchia mappa per trovare un sentiero che lo aggiri: Cartografia 40, difficoltà Normale. Tiro 07: successo da 01 a 10, **Sì, ma**. Trova un sentiero, ma il contesto suggerisce un Costo di tempo: il sentiero allunga il viaggio di un giorno.
+::: {.esempio}
+Il Passo del Corvo è chiuso. Irene studia una vecchia mappa per trovare un sentiero che lo aggiri: Cartografia 40, difficoltà Normale. Tiro 07: successo da 01 a 10, **Sì, ma**. Trova un sentiero, ma il contesto suggerisce un Costo di tempo: il sentiero allunga il viaggio di un giorno.
 
 Con altri tiri: 25, **Sì**, trova il sentiero. 33, doppio sotto il valore, **Sì, e**: trova il sentiero e uno Spiraglio (Complicazione, tiro 56, unità 6: emerge un indizio utile; sulla mappa è segnato un rifugio a metà strada). 47, fallimento entro 10, **No, ma**: niente sentiero, ma uno Spiraglio. 44, doppio sopra il valore, **No, e**: niente sentiero, e un Costo. 81, **No**.
+:::
 
 ## Difficoltà
 
@@ -548,15 +553,3 @@ Sì, ma e No, e: Costo. No, ma e Sì, e: Spiraglio. Nessun Colpo di scena nelle 
 **Poteri.** Costo in Salute, pagato a effetto concluso. Sì, e: costa 1. No, e: costo pieno senza effetto. Fallimento: nessun costo.
 
 **Miglioramento.** Successo che conta: segno. A fine sessione, 1d100 per ogni segno: se supera il valore, +1d5 (unità del tiro diviso 2, per eccesso).
-
-# Riconoscimenti
-
-FASERQuest è un adattamento di **Hack100** (Release 1.03) di Joe Carruthers, hack100rpg.com. Testo di Hack100 © 2021-2023 Joe Carruthers, rilasciato con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (<https://creativecommons.org/licenses/by-sa/4.0/>). Le illustrazioni di Hack100 non sono incluse.
-
-Modifiche rispetto a Hack100: traduzione in italiano, con gli Specialisms rinominati Abilità, come nella tabella Abilità di FASER; i risultati delle prove sono allineati ai sei risultati dell'Oracolo di FASER, con Costo e Spiraglio al posto degli effetti liberi di critici e fallimenti; le procedure che richiedevano un arbitro (Abilità, costo dei Poteri, equipaggiamento) sono adattate al gioco in solitario; nuove sezioni Prova o Oracolo, Dal valore alla riga dell'Oracolo, Conversazione e Primo soccorso a sei risultati; i PNG usano i generatori di FASER; aggiunta la lancia alla tabella delle armi; dimezzato il costo in Salute dell'Attacco magico; esempi nuovi. Le regole opzionali dell'appendice di Hack100 non sono incluse.
-
-FASERQuest usa l'Oracolo, la Complicazione, il Tono della conversazione, il Livello di Sfida e i generatori di **FASER**.
-
-# Licenza
-
-© 2026 Roberto Bisceglie. Quest'opera contiene testo adattato da Hack100 di Joe Carruthers ed è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita creativecommons.org/licenses/by-sa/4.0/.

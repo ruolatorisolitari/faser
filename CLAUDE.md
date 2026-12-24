@@ -19,4 +19,6 @@ Guida per Claude Code in questo repository. Leggi prima `README.md` e
   MUNE è anonimo e non va nominato.
 - Conserva attribuzioni e licenze, compresa quella di Hack100.
 - Dopo una modifica compila il titolo:
-  `md-typst-book build impaginazione/libri/<id>.yml`.
+  `md-typst-book build impaginazione/libri/faser.yml`, e guarda le pagine.
+- Una voce lunga in una tabella d100 a due colonne si stringe da sola: sopra
+  le 38 battute la tabella passa a due pagine.
