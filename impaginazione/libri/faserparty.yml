@@ -1,0 +1,22 @@
+# File libro di md-typst-book. Riferimento delle chiavi:
+# https://github.com/zeruhur/md-typst-book/blob/main/docs/book-file.md
+title: FASERParty
+subtitle: "Emulatore di giocatori per FASER"
+author: Roberto Bisceglie
+year: 2026
+lang: it
+source: ../../testi/faserparty.md
+theme: plain
+trim: [6in, 9in]
+bleed: 0.125in
+credits: |
+  Testi: Roberto Bisceglie.
+license: |
+  Quest'opera è rilasciata con licenza Creative Commons Attribuzione -
+  Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).
+  Per leggere una copia della licenza visita
+  creativecommons.org/licenses/by-sa/4.0/.
+options:
+  contents_title: Sommario
+  contents_depth: 1
+  justify: false
