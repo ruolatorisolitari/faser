@@ -1114,57 +1114,57 @@ Il legame con il PG o con un PNG della lista.
 Ciò che nasconde.
 
 | d100 | Voce | d100 | Voce |
-| :----- | :-------------------------- | :----- | :----------------------------- |
-| 01 | Tradimento | 51 | Rimorso profondo |
-| 02 | Identità | 52 | Minaccia occultata |
-| 03 | Conoscenza proibita | 53 | Destino avverso |
-| 04 | Ambizione segreta | 54 | Falso miracolo |
-| 05 | Origine misteriosa | 55 | Disposizione ereditaria |
-| 06 | Passato oscuro | 56 | Prigioniero di un segreto |
-| 07 | Destino nascosto | 57 | Congiura straniera |
-| 08 | Colpa | 58 | Segreto dell'arte |
-| 09 | Relazione illecita | 59 | Comprensione universale |
-| 10 | Abilità straordinarie | 60 | Archivio proibito |
-| 11 | Fortuna nascosta | 61 | Fede segreta |
-| 12 | Oggetto rubato | 62 | Talento nascosto |
-| 13 | Profezia | 63 | Segreto mortale |
-| 14 | Scoperta scientifica | 64 | Disabilità celata |
-| 15 | Mistero dell'arte | 65 | Incubo ricorrente |
-| 16 | Famiglia sconosciuta | 66 | Maledizione ancestrale |
-| 17 | Rivelazione divina | 67 | Testamento segreto |
-| 18 | Debolezza segreta | 68 | Apprendimento non autorizzato |
-| 19 | Rottura di fiducia | 69 | Creatura nascosta |
-| 20 | Crimine impunito | 70 | Visione profetica |
-| 21 | Vittima di inganno | 71 | Errore del passato |
-| 22 | Manovre politiche | 72 | Trauma rimosso |
-| 23 | Vendetta personale | 73 | Motivazioni occulte |
-| 24 | Segreto finanziario | 74 | Tesoro sepolto |
-| 25 | Conoscenza perduta | 75 | Convinzioni ereditate |
-| 26 | Sogno premonitore | 76 | Tecnica segreta |
-| 27 | Rito proibito | 77 | Desiderio inespresso |
-| 28 | Apparizione soprannaturale | 78 | Incontro sovrannaturale |
-| 29 | Alleato nascosto | 79 | Età falsa |
-| 30 | Intrigo governativo | 80 | Responsabilità nascoste |
-| 31 | Identità segreta | 81 | Morte evitata |
-| 32 | Patto con un potente | 82 | Rivelazione filosofica |
-| 33 | Famiglia scomparsa | 83 | Figlio segreto |
-| 34 | Ricordo rimosso | 84 | Fede scossa |
-| 35 | Progetto segreto | 85 | Progettazione segreta |
-| 36 | Giuramento segreto | 86 | Ricatto subito |
-| 37 | Mistero del passato | 87 | Presagio oscuro |
-| 38 | Invenzione segreta | 88 | Rimozione di memoria |
-| 39 | Lettera mai spedita | 89 | Caduta da eroe |
-| 40 | Male nascosto | 90 | Diario nascosto |
-| 41 | Bugia perpetua | 91 | Energia nascosta |
-| 42 | Ambizione nascosta | 92 | Erede nascosto |
-| 43 | Verità celata | 93 | Compromesso politico |
-| 44 | Conoscenza ancestrale | 94 | Potere ereditato |
-| 45 | Mente controllata | 95 | Crimine segreto |
-| 46 | Verità scomoda | 96 | Debito di sangue |
-| 47 | Complice incolpevole | 97 | Scambio di persona |
-| 48 | Scomparso senza traccia | 98 | Ricordo falsificato |
-| 49 | Curiosità innata | 99 | Doppia vita |
-| 50 | Legame invisibile | 00 | Profezia fallita |
+| :----- | :-------------------------------------------------- | :----- | :-------------------------------------------------- |
+| 01 | Non è chi dice di essere. | 51 | Capisce una lingua che finge di non conoscere. |
+| 02 | Ha una seconda famiglia. | 52 | Porta un'arma nascosta. |
+| 03 | Lavora per il nemico. | 53 | È sotto falso nome per ordine di un'autorità. |
+| 04 | Ha ucciso una persona e nessuno lo sospetta. | 54 | Sorveglia il PG per conto di altri. |
+| 05 | Sa chi è il vero colpevole e tace. | 55 | Conosceva già il PG e non lo dice. |
+| 06 | Ha rubato ciò che lo ha reso ricco. | 56 | Sa del PG qualcosa che il PG ignora. |
+| 07 | È sul lastrico e finge il contrario. | 57 | Ha avuto l'ordine di fermare il PG. |
+| 08 | È molto più ricco di quanto mostra. | 58 | Ha bisogno del PG più di quanto ammetta. |
+| 09 | Ha un figlio che non ha mai riconosciuto. | 59 | È innamorato di qualcuno che gli sta accanto ogni giorno. |
+| 10 | Ama qualcuno che non dovrebbe amare. | 60 | Si è sposato soltanto per denaro. |
+| 11 | Ha tradito un amico, che non lo sa. | 61 | Il suo matrimonio non è valido. |
+| 12 | Conserva una lettera che rovinerebbe un potente. | 62 | Scrive lettere anonime. |
+| 13 | Non sa fare il mestiere che dice di fare. | 63 | Tiene un diario in cui annota le colpe degli altri. |
+| 14 | Non sa leggere e se ne vergogna. | 64 | Gioca d'azzardo e perde. |
+| 15 | Sta perdendo la vista. | 65 | Non riesce a smettere di bere. |
+| 16 | È malato e non ha detto a nessuno quanto è grave. | 66 | Ruba piccole cose senza motivo. |
+| 17 | Ha finto la propria morte. | 67 | Dà asilo a qualcuno in cantina. |
+| 18 | Tiene nascosta una persona ricercata. | 68 | Mantiene di nascosto la famiglia di un uomo che ha rovinato. |
+| 19 | Paga un ricattatore ogni mese. | 69 | Fa beneficenza in segreto e se ne vergogna. |
+| 20 | Ricatta qualcuno che tutti rispettano. | 70 | Ha avvelenato qualcuno poco alla volta. |
+| 21 | Appartiene a una setta. | 71 | Ha lasciato morire una persona che poteva salvare. |
+| 22 | Prega un dio che qui è proibito. | 72 | Ha disobbedito a un ordine e altri ne hanno pagato il prezzo. |
+| 23 | Non crede più in ciò che predica. | 73 | Ha dato l'ordine che ha causato una strage. |
+| 24 | Ha falsificato il documento da cui dipende la sua posizione. | 74 | Ha fatto un patto di cui si pente. |
+| 25 | Il suo gesto eroico non è mai avvenuto. | 75 | Il debito che dice di aver saldato è ancora aperto. |
+| 26 | Si è preso il merito del lavoro di un altro. | 76 | Ha promesso la stessa cosa a due persone. |
+| 27 | Ha nascosto un corpo. | 77 | Ha perso i ricordi di un intero anno. |
+| 28 | Ha visto un delitto ed è fuggito. | 78 | Sente una voce che nessun altro sente. |
+| 29 | Ha mandato in prigione un innocente. | 79 | Fa sogni che poi si avverano. |
+| 30 | Ha appiccato l'incendio che tutti credono un incidente. | 80 | Ha un dono che la gente temerebbe. |
+| 31 | Vende informazioni al miglior offerente. | 81 | È stato vittima di un esperimento. |
+| 32 | Fa entrare merci proibite. | 82 | È legato a un luogo e non può allontanarsene a lungo. |
+| 33 | Scava di notte in un posto preciso. | 83 | Nutre una creatura che tutti credono morta. |
+| 34 | Conosce un passaggio che non è su nessuna mappa. | 84 | Ha scoperto qualcosa che cambierebbe tutto e ha paura di dirlo. |
+| 35 | Ha trovato un tesoro e non sa come spenderlo senza farsi notare. | 85 | Ha distrutto le prove di una scoperta. |
+| 36 | Custodisce un oggetto che molti cercano. | 86 | Sa che il prodotto che vende è pericoloso. |
+| 37 | Ha perso l'oggetto che doveva custodire. | 87 | Trucca i conti. |
+| 38 | Ha venduto un cimelio di famiglia e lo ha sostituito con una copia. | 88 | Ha comprato la carica che occupa. |
+| 39 | Sta progettando di fuggire. | 89 | È il vero autore di uno scritto scandaloso. |
+| 40 | Prepara una vendetta da anni. | 90 | Ha diffuso la voce che ha rovinato un rivale. |
+| 41 | Partecipa a una congiura. | 91 | Sa quando succederà qualcosa di grave. |
+| 42 | Vorrebbe uscire da una congiura e non può. | 92 | Aspetta un segnale da qualcuno. |
+| 43 | Ha giurato fedeltà a due padroni. | 93 | Riceve visite solo di notte. |
+| 44 | Ha un gemello di cui non parla mai. | 94 | Obbedisce agli ordini di una persona che nessuno ha mai visto. |
+| 45 | La persona che chiama sorella è sua figlia. | 95 | Non vuole che la persona scomparsa venga ritrovata. |
+| 46 | Suo padre non è l'uomo che tutti credono. | 96 | Sa dove si trova chi tutti cercano. |
+| 47 | È l'erede di qualcuno molto importante. | 97 | Ha già tentato di fuggire una volta, e qualcuno lo sa. |
+| 48 | Discende da una famiglia odiata. | 98 | Ha paura di qualcuno che gli altri considerano innocuo. |
+| 49 | Viene da un paese nemico. | 99 | Protegge il vero responsabile perché gli vuole bene. |
+| 50 | Ha più anni di quanti ne dichiara. | 00 | Il suo segreto è già noto a tutti, tranne che a lui. |
 
 ### Manierismo
 
@@ -1405,52 +1405,52 @@ Un luogo segnato dal passato.
 | 01 | Arco trionfale | 51 | Boschetto sacro |
 | 02 | Castello | 52 | Terme antiche |
 | 03 | Fortezza | 53 | Sala degli arazzi |
-| 04 | Tempio antico | 54 | Monastero segreto |
+| 04 | Tempio antico | 54 | Eremo scavato nella roccia |
 | 05 | Città antica | 55 | Colonna votiva |
 | 06 | Palazzo reale | 56 | Altare degli dei |
 | 07 | Muro di difesa | 57 | Darsena antica |
-| 08 | Torre di avvistamento | 58 | Piazza degli artigiani |
-| 09 | Via commerciale | 59 | Vecchia locanda dei viaggiatori |
+| 08 | Torre di avvistamento | 58 | Vecchia sede di una gilda |
+| 09 | Via commerciale | 59 | Stazione di cambio dei cavalli |
 | 10 | Porto storico | 60 | Portico antico |
 | 11 | Mercato antico | 61 | Ossario |
-| 12 | Piazza centrale | 62 | Antica prigione segreta |
+| 12 | Piazza centrale | 62 | Casa in cui fu firmata una pace |
 | 13 | Strada lastricata antica | 63 | Viale delle statue |
 | 14 | Teatro antico | 64 | Sala dei consigli |
 | 15 | Anfiteatro | 65 | Piazza delle adunanze |
 | 16 | Biblioteca antica | 66 | Torre dei segnali |
 | 17 | Santuario antico | 67 | Tomba del re |
-| 18 | Monastero antico | 68 | Spelonca misteriosa |
+| 18 | Monastero antico | 68 | Grotta dipinta |
 | 19 | Campo di battaglia | 69 | Magazzini del sale |
-| 20 | Tana dei ladri | 70 | Bastione difensivo |
+| 20 | Tana dei ladri | 70 | Fossato interrato |
 | 21 | Grotta nascosta | 71 | Sala capitolare |
 | 22 | Prigione antica | 72 | Monastero in rovina |
 | 23 | Vecchio cimitero | 73 | Torre del tesoro |
-| 24 | Sentiero dei pellegrini | 74 | Piazza dei mercanti |
+| 24 | Sentiero dei pellegrini | 74 | Magazzino delle spezie |
 | 25 | Bastione | 75 | Antico passaggio |
 | 26 | Loggia dei mercanti | 76 | Villa di un tiranno |
-| 27 | Torre dell'orologio | 77 | Vecchia locanda dei mercenari |
+| 27 | Torre dell'orologio | 77 | Accampamento di un esercito scomparso |
 | 28 | Piazzale delle fontane | 78 | Porta murata |
 | 29 | Città murata | 79 | Pietra dei giuramenti |
 | 30 | Faro antico | 80 | Borgo fortificato |
 | 31 | Vecchia locanda | 81 | Fonte votiva |
 | 32 | Trincea di guerra | 82 | Mura ciclopiche |
 | 33 | Giardino segreto | 83 | Stanza delle curiosità |
-| 34 | Casa natale di un eroe | 84 | Monastero dei monaci erranti |
+| 34 | Casa natale di un eroe | 84 | Ospizio per viandanti |
 | 35 | Antico pozzo | 85 | Osservatorio antico |
-| 36 | Ponte di pietra | 86 | Portico misterioso |
+| 36 | Ponte di pietra | 86 | Scalinata consumata dai passi |
 | 37 | Terreno sacro | 87 | Santuario dell'oracolo |
-| 38 | Piazza del mercato storica | 88 | Torre dei prigionieri |
-| 39 | Abitazione nobiliare | 89 | Tomba della regina |
-| 40 | Tomba antica | 90 | Caverna segreta |
-| 41 | Fortezza sul confine | 91 | Piazza dei viaggiatori |
-| 42 | Teatro all'aperto | 92 | Bastione crollato |
+| 38 | Pesa pubblica | 88 | Torre dei prigionieri |
+| 39 | Abitazione nobiliare | 89 | Mausoleo di famiglia |
+| 40 | Tomba antica | 90 | Rifugio di ribelli |
+| 41 | Dogana di confine in disuso | 91 | Pietra miliare |
+| 42 | Palco delle proclamazioni | 92 | Breccia nelle mura |
 | 43 | Forgia antica | 93 | Chiostro |
-| 44 | Tempio in rovina | 94 | Monastero abbandonato |
-| 45 | Sala del trono | 95 | Torre di guardia sul mare |
-| 46 | Molo storico | 96 | Colonna dei proclami |
-| 47 | Piazza dei giustizieri | 97 | Antico porto commerciale |
+| 44 | Tempio in rovina | 94 | Scuola di un maestro celebre |
+| 45 | Sala del trono | 95 | Batteria costiera |
+| 46 | Cantiere navale dismesso | 96 | Colonna dei proclami |
+| 47 | Piazza dei giustizieri | 97 | Miniera storica |
 | 48 | Antica bottega | 98 | Acquedotto |
-| 49 | Luogo di un'esecuzione | 99 | Vecchia locanda dei cacciatori |
+| 49 | Luogo di un'esecuzione | 99 | Albero delle riunioni |
 | 50 | Borgo antico | 00 | Lapide senza nome |
 
 ## Generatore di creature
@@ -1747,55 +1747,55 @@ Che cosa si racconta di lei.
 | d100 | Voce | d100 | Voce |
 | :----- | :------------------- | :----- | :----------------------------- |
 | 01 | Profezia | 51 | Prova |
-| 02 | Eroe | 52 | Leggenda perduta |
+| 02 | Eroe | 52 | Canzone di cui manca l'ultima strofa |
 | 03 | Mostro | 53 | Alleanza |
-| 04 | Dea | 54 | Oscuri segreti |
+| 04 | Dea | 54 | Porta che non va aperta |
 | 05 | Demone | 55 | Disputa |
-| 06 | Spirito | 56 | Ombra eterna |
+| 06 | Spirito | 56 | Notte durata un anno |
 | 07 | Incantesimo | 57 | Antica civiltà |
 | 08 | Portale | 58 | Catena |
 | 09 | Tesoro | 59 | Devozione |
 | 10 | Maledizione | 60 | Patto con l'oscurità |
 | 11 | Avventura | 61 | Caduta degli dèi |
-| 12 | Destino | 62 | Creazione divina |
-| 13 | Gigante | 63 | Caduta celestiale |
-| 14 | Primo re | 64 | Potere antico |
+| 12 | Destino | 62 | Primo essere vivente |
+| 13 | Gigante | 63 | Cometa di sventura |
+| 14 | Primo re | 64 | Arma sepolta con il suo padrone |
 | 15 | Città perduta | 65 | Schiavitù |
 | 16 | Città sommersa | 66 | Venerazione |
-| 17 | Follia | 67 | Segreti degli antichi |
-| 18 | Conflitto | 68 | Maledizione eterna |
+| 17 | Follia | 67 | Lingua che nessuno parla più |
+| 18 | Conflitto | 68 | Colpa che passa di padre in figlio |
 | 19 | Amore | 69 | Guerra degli dei |
-| 20 | Oscurità | 70 | Creazione del cosmo |
-| 21 | Illuminazione | 71 | Leggenda dimenticata |
+| 20 | Oscurità | 70 | Uovo da cui nacque il mondo |
+| 21 | Illuminazione | 71 | Festa di cui si è persa la ragione |
 | 22 | Caduta | 72 | Sigillo |
 | 23 | Redenzione | 73 | Vittoria |
-| 24 | Creazione | 74 | Destino oscuro |
-| 25 | Coraggio | 75 | Potere segreto |
+| 24 | Origine del fuoco | 74 | Data in cui tutto finirà |
+| 25 | Coraggio | 75 | Vero nome di una creatura |
 | 26 | Sconfitta | 76 | Profondità |
-| 27 | Legame | 77 | Cambiamento |
+| 27 | Legame | 77 | Uomo diventato bestia |
 | 28 | Rivolta | 78 | Oltre la morte |
-| 29 | Tradimento | 79 | Creazione oscura |
-| 30 | Vendetta | 80 | Legame eterno |
-| 31 | Rinascita | 81 | Ombra invincibile |
-| 32 | Creazione del mondo | 82 | Tragico amore |
+| 29 | Tradimento | 79 | Creatura fatta da mani umane |
+| 30 | Vendetta | 80 | Amanti divenuti pietra |
+| 31 | Rinascita | 81 | Esercito che marcia di notte |
+| 32 | Creazione del mondo | 82 | Sposa rapita |
 | 33 | Prima guerra | 83 | Stregoneria |
-| 34 | Magia perduta | 84 | Oscuri desideri |
-| 35 | Metamorfosi | 85 | Rinascita celeste |
+| 34 | Magia perduta | 84 | Desiderio esaudito a caro prezzo |
+| 35 | Metamorfosi | 85 | Bambino allevato dalle bestie |
 | 36 | Iniziazione | 86 | Re dormiente |
-| 37 | Segreto | 87 | Caduta degli eroi |
-| 38 | Protezione | 88 | Morte eterna |
+| 37 | Segreto | 87 | Ultimo duello |
+| 38 | Protezione | 88 | Viaggio nel paese dei morti |
 | 39 | Ombra | 89 | Fiume che scorre al contrario |
-| 40 | Oscuri poteri | 90 | Stella caduta |
-| 41 | Corruzione | 91 | Tradimento divino |
+| 40 | Nome che non si deve pronunciare | 90 | Stella caduta |
+| 41 | Corruzione | 91 | Dono avvelenato |
 | 42 | Tragedia | 92 | Disciplina |
-| 43 | Riscatto | 93 | Rinascita oscura |
-| 44 | Magia proibita | 94 | Redenzione eterna |
+| 43 | Prigionia sotto la montagna | 93 | Ritorno annunciato |
+| 44 | Libro che nessuno può leggere | 94 | Pellegrinaggio senza fine |
 | 45 | Incubo | 95 | Diluvio |
-| 46 | Sacrificio | 96 | Ombra immortale |
-| 47 | Ossa antiche | 97 | Guerra eterna |
-| 48 | Sete di potere | 98 | Oscuri maestri |
+| 46 | Sacrificio | 96 | Traghettatore |
+| 47 | Ossa antiche | 97 | Tregua che nessuno può rompere |
+| 48 | Sete di potere | 98 | Maestro che divorò gli allievi |
 | 49 | Nascita | 99 | Doppio malvagio |
-| 50 | Destino divino | 00 | Oscuri legami |
+| 50 | Eroe che non è mai tornato | 00 | Debito verso la morte |
 
 ## Generatore di avventure
 
