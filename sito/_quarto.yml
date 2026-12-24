@@ -96,7 +96,7 @@ website:
   page-footer:
     left: "© 2023-2026 Roberto Bisceglie, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it)"
     center: "[Riconoscimenti](/manuali/appendici/riconoscimenti-e-licenza.md)"
-    right: "Un progetto di [Ruolatori Solitari](https://t.me/ruolatorisolitari)"
+    right: "Un progetto di [Ruolatori Solitari](https://ruolatorisolitari.it/)"
 
 brand: _brand.yml
 
