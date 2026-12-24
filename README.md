@@ -18,7 +18,11 @@ Lo stato di ogni titolo è in [catalogo.yml](catalogo.yml).
 - `testi/`: i sorgenti, uno per titolo. Sono la fonte di verità.
 - `impaginazione/libri/faser.yml`: il file libro del volume.
 - `impaginazione/TRADE-DRESS.md`: la veste grafica; il tema è in `impaginazione/temi/faser/`.
-- `impaginazione/arte/ART-HANDOFF.md`: brief per le illustrazioni.
+- `impaginazione/arte/ART-HANDOFF.md`: brief per le illustrazioni, generate con
+  Seedream 5.5. `arte/prepara.py` le porta nel tema, a colori e in grigio.
+- `impaginazione/copertine/`: `fronte.py` compone il fronte, `stampa.py` la
+  copertina KDP completa (dorso calcolato dalle pagine), `quarta.yml` il testo
+  della quarta.
 - `docs/`: le pagine del sito, con il testo della versione 1.0.1 (docsify).
   `index.html`, `CNAME` e `.nojekyll` restano nella radice, da cui GitHub
   Pages pubblica il sito.

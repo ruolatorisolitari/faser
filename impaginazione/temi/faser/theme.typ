@@ -56,9 +56,9 @@
 #let appendici = { pagebreak(weak: true); _libro.update("appendici"); _segna("Appendici") }
 
 // --- Aperture ---------------------------------------------------------------
-// Apertura di un libro: pagina intera al vivo. `arte`: immagine a tutta
-// finestra (percorso dalla radice della compilazione), o niente.
-#let libro(id, titolo, motto, testo-breve, arte: none) = {
+// Apertura di un libro: pagina intera al vivo. L'illustrazione è
+// assets/aperture/<id>.jpg (vedi impaginazione/arte/prepara.py).
+#let libro(id, titolo, motto, testo-breve) = {
   [#metadata(none) <fine-libro>]
   pagebreak(weak: true, to: "odd")
   [#metadata(none) <inizio-libro>]
@@ -74,11 +74,7 @@
     let (fx, fy, fw, fh) = (x0 + 46pt, y0 + 46pt, tw - 92pt, 330pt)
     place(top + left, dx: fx + 6pt, dy: fy + 6pt, rect(width: fw, height: fh, fill: inchiostro))
     place(top + left, dx: fx, dy: fy, block(width: fw, height: fh, fill: c("vivo"), stroke: 3.5pt + inchiostro, clip: true,
-      if arte != none { image(arte, width: 100%, height: 100%, fit: "cover") } else {
-        place(polygon(fill: c("velo").transparentize(72%), (0pt, 0pt), (fw * 0.5, 0pt), (fw * 0.12, fh), (0pt, fh)))
-        place(polygon(fill: c("velo").transparentize(82%), (fw * 0.6, 0pt), (fw * 0.78, 0pt), (fw * 0.4, fh), (fw * 0.22, fh)))
-        place(center + horizon, text(font: stretto, size: 8.5pt, fill: white)[illustrazione])
-      }))
+      image("assets/aperture/" + id + (if _colore.get() { "" } else { "-grigio" }) + ".jpg", width: 100%, height: 100%, fit: "cover")))
     let logo = if _colore.get() { "giallo" } else { "bianco" }
     place(top + left, dx: x0 + 44pt, dy: y0 + 404pt, {
       if id == "faser" { image("assets/logo-" + logo + ".svg", height: 74pt) } else {
@@ -251,7 +247,8 @@
   set page(width: tw + b, height: th + 2 * b,
     margin: (inside: g.inside, outside: g.outside + b, top: g.top + b, bottom: g.bottom + b),
     footer-descent: 10pt, footer: piede)
-  set text(font: testo, size: o.corpo, lang: m.lang, hyphenate: false, fill: inchiostro)
+  set text(font: testo, size: o.corpo, lang: m.lang, hyphenate: false,
+    fill: if o.colore and (m.edition == "digital" or o.stampa_a_colori) { inchiostro } else { black })
   set par(justify: false, leading: o.interlinea, spacing: o.spazio_paragrafi)
   set list(marker: context box(width: 5pt, height: 5pt, baseline: -1.2pt, polygon(fill: c("vivo"), (2.5pt, 0pt), (5pt, 2.5pt), (2.5pt, 5pt), (0pt, 2.5pt))), indent: 2pt, body-indent: 6pt, spacing: 4.9pt)
   set enum(indent: 0pt, body-indent: 6pt, spacing: 4.9pt, numbering: n => context text(font: titoli, size: 11.5pt, fill: c("tinta"), str(n)))

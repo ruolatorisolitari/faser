@@ -19,8 +19,10 @@ themes: [../temi]
 theme: faser
 trim: [6in, 9in]
 bleed: 0.125in
+cover: ../copertine/faser.pdf
 credits: |
   Testi: Roberto Bisceglie. FASERQuest è adattato da Hack100 (Release 1.03) di Joe Carruthers, CC BY-SA 4.0.
+  Copertina e illustrazioni generate con Seedream 5.5.
 license: |
   Quest'opera è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0). creativecommons.org/licenses/by-sa/4.0/
 options:

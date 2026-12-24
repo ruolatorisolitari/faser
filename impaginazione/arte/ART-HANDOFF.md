@@ -25,9 +25,9 @@ coperti dal logo.
 | # | File | Dove | Pixel finali | Genera a |
 | --- | --- | --- | --- | --- |
 | 1 | `copertina/fronte.png` | copertina, al vivo, a colori | 1838 x 2775 | verticale 2:3 |
-| 2 | `aperture/faser.png` | apertura di FASER | 1420 x 1376 | quadrata 1:1 |
-| 3 | `aperture/faserquest.png` | apertura di FASERQuest | 1420 x 1376 | quadrata 1:1 |
-| 4 | `aperture/faserparty.png` | apertura di FASERParty | 1420 x 1376 | quadrata 1:1 |
+| 2 | `aperture/faser.jpg` | apertura di FASER | 1420 x 1376 | quadrata 1:1 |
+| 3 | `aperture/faserquest.jpg` | apertura di FASERQuest | 1420 x 1376 | quadrata 1:1 |
+| 4 | `aperture/faserparty.jpg` | apertura di FASERParty | 1420 x 1376 | quadrata 1:1 |
 
 Consegna i file grandi come escono, senza ritagli né ingrandimenti: il
 ritaglio si fa qui. Dai `riferimento-1.2.jpg` al generatore come immagine di
