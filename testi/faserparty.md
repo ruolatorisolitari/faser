@@ -26,7 +26,7 @@ Ogni compagno ha tre tratti e un livello di Collaborazione.
 | **Strategia** | Osserva, prepara, pianifica, cerca il vantaggio. |
 | **Diplomazia** | Parla, tratta, legge le persone. |
 
-La somma dei punteggi assegnati ai tre tratti è sempre 100I tre tratti sommano sempre a 100. Il punteggio di ogni Ogni tratto è la probabilità che il compagno scelga quell'approccio.
+La somma dei punteggi assegnati ai tre tratti è sempre 100. Il punteggio di ogni tratto è la probabilità che il compagno scelga quell'approccio.
 
 ## Collaborazione
 
@@ -42,12 +42,6 @@ Indica quanto il compagno segue i piani del PG. Ogni livello corrisponde a una r
 
 Dopo una scena in cui il PG ha aiutato o danneggiato il compagno in modo evidente, puoi spostare la Collaborazione di un livello verso l'alto o verso il basso.
 
-## Obiettivo e carattere
-
-Dai al compagno un Obiettivo, come a ogni PNG importante: deducilo dalla fiction o tiralo sul Generatore di PNG di FASER. L'Obiettivo pesa quando il compagno decide se seguire un piano e quando fa di testa sua.
-
-Personalità e Manierismo, se li hai, non cambiano i tiri: servono a dare voce al compagno.
-
 ## Archetipi
 
 | Archetipo | Audacia | Strategia | Diplomazia | Collaborazione |
@@ -59,6 +53,12 @@ Personalità e Manierismo, se li hai, non cambiano i tiri: servono a dare voce a
 | Equilibrato | 33 | 34 | 33 | Affidabile |
 
 Puoi creare altri profili: basta che i tre tratti sommino a 100.
+
+## Obiettivo e carattere
+
+Dai al compagno un Obiettivo, come a ogni PNG importante: deducilo dalla fiction o tiralo sul Generatore di PNG di FASER. L'Obiettivo pesa quando il compagno decide se seguire un piano e quando fa di testa sua.
+
+Personalità e Manierismo, se li hai, non cambiano i tiri: servono a dare voce al compagno.
 
 # Quando usare FASERParty
 

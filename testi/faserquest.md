@@ -253,7 +253,7 @@ Un difensore può opporsi a tutti gli attacchi che riceve nel round.
 
 Il Danno non scende sotto 0. Sottrai il Danno dalla Salute del difensore.
 
-Un "Sì, ma" ha sempre decine 0: è un colpo di striscio, che fa solo il danno dell'arma. In combattimento i "ma" non richiedono Complicazioni: il loro effetto è già nel Danno o nel colpo mancato di poco. Se vuoi un combattimento più narrativo, puoi leggerli come nelle altre prove.
+Un "Sì, ma" ha decine 0 (1 con un tiro di 10): è un colpo di striscio, che fa quasi solo il danno dell'arma. In combattimento i "ma" non richiedono Complicazioni: il loro effetto è già nel Danno o nel colpo mancato di poco. Se vuoi un combattimento più narrativo, puoi leggerli come nelle altre prove.
 
 ## Armi
 

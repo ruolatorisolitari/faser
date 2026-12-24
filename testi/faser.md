@@ -6,7 +6,7 @@ version: "1.3"
 
 # Introduzione
 
-FASER è nato nel 2023 per la comunità italiana di giocatori di ruolo solitari che si ritrova su ruolatorisolitari.it, sul forum e nel gruppo Telegram. Mancava un emulatore di game master in italiano, e gran parte del materiale disponibile era, ed è ancora, in inglese.
+FASER è nato nel 2023 per la comunità italiana di giocatori di ruolo solitari che si ritrova sul forum e nel gruppo Telegram. Mancava un emulatore di game master in italiano, e gran parte del materiale disponibile era, ed è ancora, in inglese.
 
 L'obiettivo era un motore di gioco solitario semplice, abbastanza profondo da reggere una campagna, con i generatori casuali che servono e non di più. Soprattutto, doveva essere gratuito e a licenza libera.
 
@@ -826,7 +826,7 @@ Ciò che si vede: corpo, abiti, segni.
 
 ### Personalità
 
-Un tratto di carattere stabile.
+Un tratto costante del suo carattere.
 
 | d100 | Voce | d100 | Voce |
 | :----- | :------------- | :----- | :---------------- |
@@ -2233,5 +2233,3 @@ Un ringraziamento speciale al gruppo Telegram dei Ruolatori Solitari (<https://t
 © 2023-2026 Roberto Bisceglie. Quest'opera è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita creativecommons.org/licenses/by-sa/4.0/.
 
 Cerchi altri appassionati con cui confrontarti? Unisciti al gruppo Ruolatori Solitari: t.me/ruolatorisolitari
-
-Visita anche il portale ruolatorisolitari.it, dove trovi articoli di approfondimento e una lista di risorse per iniziare le tue partite.
