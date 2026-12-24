@@ -22,3 +22,5 @@ Guida per Claude Code in questo repository. Leggi prima `README.md` e
   `md-typst-book build impaginazione/libri/faser.yml`, e guarda le pagine.
 - Una voce lunga in una tabella d100 a due colonne si stringe da sola: sopra
   le 38 battute la tabella passa a due pagine.
+- Il sito (`sito/`) si genera dai testi: non scrivere testo dei manuali lì. Se
+  cambi un titolo di primo livello, aggiorna il menu in `sito/_quarto.yml`.

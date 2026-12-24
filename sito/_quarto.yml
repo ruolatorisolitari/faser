@@ -1,0 +1,115 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: prepara.py
+  render:
+    - index.qmd
+    - "manuali/**/*.md"
+  resources:
+    - CNAME
+    - assets/font/*
+
+lang: it
+
+website:
+  title: "FASER"
+  description: "Framework per Avventure Solitarie Emergenti di Ruolo: l'emulatore di game master in italiano, con licenza aperta."
+  site-url: "https://faser.ruolatorisolitari.it/"
+  repo-url: "https://github.com/ruolatorisolitari/faser"
+  image: assets/finestra.jpg
+  open-graph:
+    locale: it_IT
+  favicon: assets/ruolatori-solitari.png
+  page-navigation: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    title: false
+    logo: assets/logo.svg
+    logo-alt: "FASER, pagina iniziale"
+    left:
+      - text: "FASER"
+        href: manuali/faser/introduzione.md
+      - text: "FASERQuest"
+        href: manuali/faserquest/introduzione.md
+      - text: "FASERParty"
+        href: manuali/faserparty/introduzione.md
+    right:
+      - icon: telegram
+        href: https://t.me/ruolatorisolitari
+        aria-label: "Gruppo Telegram"
+      - icon: github
+        href: https://github.com/ruolatorisolitari/faser
+        aria-label: "Sorgenti su GitHub"
+
+  sidebar:
+    style: floating
+    collapse-level: 1
+    contents:
+      - section: "FASER"
+        contents:
+          - manuali/faser/introduzione.md
+          - manuali/faser/tecniche.md
+          - manuali/faser/l-oracolo.md
+          - manuali/faser/png-e-sfide.md
+          - section: "Parte IV: Generatori"
+            contents:
+              - manuali/faser/generatore-di-png.md
+              - manuali/faser/generatore-di-luoghi.md
+              - manuali/faser/generatore-di-creature.md
+              - manuali/faser/generatore-di-avventure.md
+          - manuali/faser/esempio-di-gioco.md
+          - manuali/faser/scheda-riassuntiva.md
+          - manuali/faser/scheda-delle-liste.md
+      - section: "FASERQuest"
+        contents:
+          - manuali/faserquest/introduzione.md
+          - manuali/faserquest/il-personaggio.md
+          - manuali/faserquest/prove.md
+          - manuali/faserquest/combattimento.md
+          - manuali/faserquest/salute.md
+          - manuali/faserquest/poteri.md
+          - manuali/faserquest/miglioramento.md
+          - manuali/faserquest/png-e-creature.md
+          - manuali/faserquest/scheda-riassuntiva.md
+      - section: "FASERParty"
+        contents:
+          - manuali/faserparty/introduzione.md
+          - manuali/faserparty/il-profilo-del-compagno.md
+          - manuali/faserparty/quando-usare-faserparty.md
+          - manuali/faserparty/accordo.md
+          - manuali/faserparty/approccio-e-azione.md
+          - manuali/faserparty/in-combattimento.md
+          - manuali/faserparty/esempio-di-gioco.md
+          - manuali/faserparty/scheda-riassuntiva.md
+      - section: "Appendici"
+        contents:
+          - manuali/appendici/novita-della-versione-2-0.md
+          - manuali/appendici/riconoscimenti-e-licenza.md
+
+  page-footer:
+    left: "© 2023-2026 Roberto Bisceglie, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it)"
+    center: "[Riconoscimenti](/manuali/appendici/riconoscimenti-e-licenza.md)"
+    right: "Un progetto di [Ruolatori Solitari](https://t.me/ruolatorisolitari)"
+
+brand: _brand.yml
+
+filters:
+  - _extensions/gfm-callout.lua
+  - _extensions/faser.lua
+
+# Per offrire una pagina anche in altri formati (typst, epub, docx, odt, gfm)
+# aggiungili qui: assets/format-links-top.html porta i link in cima alla
+# colonna destra, come nel modello zeruhur/quarto_website.
+format:
+  html:
+    theme:
+      light: [materia, assets/custom.scss]
+      dark: [darkly, assets/custom.scss, assets/scuro.scss]
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    include-after-body: assets/format-links-top.html

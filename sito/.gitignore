@@ -1,0 +1,4 @@
+/.quarto/
+/_site/
+/manuali/
+**/*.quarto_ipynb

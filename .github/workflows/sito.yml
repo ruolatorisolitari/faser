@@ -1,0 +1,44 @@
+# Sito faser.ruolatorisolitari.it: Quarto genera le pagine da testi/.
+# Nelle PR compila soltanto; su main pubblica nel ramo gh-pages.
+name: Sito
+
+on:
+  push:
+    branches: [main]
+    paths: ["testi/**", "sito/**", ".github/workflows/sito.yml"]
+  pull_request:
+    paths: ["testi/**", "sito/**", ".github/workflows/sito.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: sito-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sito:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.6.42
+      - name: Compila
+        run: quarto render sito
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sito
+          path: sito/_site
+          retention-days: 14
+      - name: Pubblica su gh-pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd sito/_site
+          touch .nojekyll
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Sito da ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

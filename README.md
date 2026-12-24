@@ -23,9 +23,10 @@ Lo stato di ogni titolo è in [catalogo.yml](catalogo.yml).
 - `impaginazione/copertine/`: `fronte.py` compone il fronte, `stampa.py` la
   copertina KDP completa (dorso calcolato dalle pagine), `quarta.yml` il testo
   della quarta.
-- `docs/`: le pagine del sito, con il testo della versione 1.0.1 (docsify).
+- `sito/`: il sito Quarto, generato da `testi/` (vedi `sito/README.md`).
+- `docs/`: le pagine del vecchio sito, con il testo della versione 1.0.1 (docsify).
   `index.html`, `CNAME` e `.nojekyll` restano nella radice, da cui GitHub
-  Pages pubblica il sito.
+  Pages lo pubblica. Si eliminano quando Pages passa a `gh-pages`.
 - `archivio/1.0.1/`: il testo unico e l'ODT della versione 1.0.1.
 - `strumenti/normalizza_gdocs.py`: converte un'esportazione di Google Docs.
 
