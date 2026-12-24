@@ -64,6 +64,20 @@ Compagni che accettano, discutono e fanno di testa loro, come se ognuno avesse u
 
 Serve solo un dado percentuale.
 
+## Leggi e scarica {#scarica}
+
+FASER è libero: usa il formato che ti è più comodo. Il testo è sempre lo stesso, quello della versione più recente.
+
+::: {.formati}
+[**SRD online** Tutti e tre i manuali su questo sito, con ricerca.](manuali/faser/introduzione.md)
+[**PDF** Il volume impaginato a colori, 98 pagine.](scarica/FASER.pdf)
+[**EPUB** Per e-reader, telefono e tablet.](scarica/FASER.epub)
+[**ODT** Modificabile con LibreOffice e Word.](scarica/FASER.odt)
+[**SRD in Markdown** Il testo puro, per i tuoi adattamenti.](scarica/FASER-SRD.md){download="FASER-SRD.md"}
+:::
+
+Con la licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it) puoi copiare, modificare e ridistribuire FASER, se citi l'autore e mantieni la stessa licenza.
+
 ## La comunità
 
 FASER è nato nel gruppo dei Ruolatori Solitari. Per domande, consigli e resoconti di gioco, unisciti al [gruppo Telegram](https://t.me/ruolatorisolitari). Trovi FASER anche su [itch.io](https://ruolatorisolitari.itch.io/faser).

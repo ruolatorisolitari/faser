@@ -8,6 +8,7 @@ project:
   resources:
     - CNAME
     - assets/font/*
+    - scarica/*
 
 lang: it
 
@@ -37,6 +38,8 @@ website:
         href: manuali/faserquest/introduzione.md
       - text: "FASERParty"
         href: manuali/faserparty/introduzione.md
+      - text: "Scarica"
+        href: index.qmd#scarica
     right:
       - icon: telegram
         href: https://t.me/ruolatorisolitari
