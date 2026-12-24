@@ -72,9 +72,9 @@ Ci sono tre momenti tipici:
 
 ## Imprevisto
 
-In ogni tiro di FASERParty, un doppio (11, 22, 33 ... 99, 00) dà un **Imprevisto**: il compagno fa qualcosa che nessuno si aspettava. Tira un'Azione sui Presagi e interpretala nel contesto.
+Nei tiri di Accordo e di Approccio, un doppio (11, 22, 33 ... 99, 00) dà un **Imprevisto**: il compagno fa qualcosa che nessuno si aspettava. Tira un'Azione sui Presagi e interpretala nel contesto.
 
-Nei tiri di FASERParty il doppio dà sempre un Imprevisto, mai un Colpo di scena, anche quando il tiro usa la tabella dell'Oracolo.
+Nei tiri di FASERParty il doppio non dà mai un Colpo di scena, anche quando il tiro usa la tabella dell'Oracolo. Nel tiro di Azione il doppio non ha effetti: leggi le unità come sempre.
 
 I tiri di FASERParty sono tre: Accordo, Approccio e Azione. Le prove che il compagno fa con il regolamento seguono le regole del regolamento: in FASERQuest un doppio dà un "e".
 
@@ -258,7 +258,7 @@ Dettaglio non chiaro: tabella Fuori dal combattimento del tratto più alto.
 
 **In combattimento.** Diplomazia senza nessuno disposto ad ascoltare: tabella di Strategia.
 
-**Imprevisto.** Ogni doppio in un tiro di FASERParty (Accordo, Approccio, Azione): tira un'Azione sui Presagi. Nessun Colpo di scena. Le prove del regolamento seguono le loro regole.
+**Imprevisto.** Doppio nell'Accordo o nell'Approccio: tira un'Azione sui Presagi. Nel tiro di Azione il doppio non conta. Nessun Colpo di scena. Le prove del regolamento seguono le loro regole.
 
 # Riconoscimenti
 

@@ -229,6 +229,8 @@ Il combattimento usa le prove. Servono in più l'Iniziativa, per l'ordine di azi
 
 I compagni di FASERParty e i PNG seguono le stesse regole del PG.
 
+Se il tuo personaggio non sa combattere, evita lo scontro diretto. Porta un compagno, tratta, o fuggi finché sei in salute.
+
 ## Il round
 
 Il combattimento si svolge in round.
@@ -426,7 +428,7 @@ Tieni un registro dei Poteri usati, con effetto, difficoltà e costo. Evita di r
 | Muovere un oggetto a distanza | Facile | 1 per ogni kg, per ogni minuto |
 | Aumentare il Danno di un'arma o la protezione di un'armatura | Normale | 2 per ogni punto, per un combattimento |
 | Guarire un altro personaggio | Normale | 1 ogni 2 punti di Salute restituiti; non su sé stessi |
-| Attacco magico (una fiammata, un fulmine) | Normale | 1 per ogni punto di Danno; ignora l'armatura |
+| Attacco magico (una fiammata, un fulmine) | Normale | 1 ogni 2 punti di Danno, per eccesso; ignora l'armatura |
 | Piegare la volontà di qualcuno | Normale, contrapposta a Volontà | 2, più 1 per ogni +5 alla prova; per un incontro |
 | Trasformarsi in un animale, fino a un'ora | Normale | 8; una volta al giorno |
 | Furia del guerriero | Nessuna prova per attivarla (vedi sotto) | 1 decimo della Salute massima per ogni round |
@@ -435,7 +437,7 @@ La Furia del guerriero si scatena quando il personaggio fallisce una prova di Vo
 
 Gli esempi sono indicativi. In un mondo dove la magia è comune i costi possono scendere; dove è rara, salire. Bacchette, formule, gesti o ingredienti possono essere requisiti: la loro mancanza rende la prova più difficile.
 
-**Esempio.** Una strega con Magia del fuoco 50 lancia una fiammata da 4 punti di Danno contro un lupo. Attacco magico: Normale, costo 4. Tiro 44: doppio sotto 50, Sì, e. La fiammata colpisce per 4 punti, ignora l'armatura e costa solo 1 punto di Salute. Con un tiro di 55, doppio sopra 50, sarebbe stato un No, e: nessun effetto e 4 punti persi.
+**Esempio.** Una strega con Magia del fuoco 50 lancia una fiammata da 4 punti di Danno contro un lupo. Attacco magico: Normale, costo 2. Tiro 44: doppio sotto 50, Sì, e. La fiammata colpisce per 4 punti, ignora l'armatura e costa solo 1 punto di Salute. Con un tiro di 55, doppio sopra 50, sarebbe stato un No, e: nessun effetto e 2 punti persi.
 
 # Miglioramento
 
@@ -551,7 +553,7 @@ Sì, ma e No, e: Costo. No, ma e Sì, e: Spiraglio. Nessun Colpo di scena nelle 
 
 FASERQuest è un adattamento di **Hack100** (Release 1.03) di Joe Carruthers, hack100rpg.com. Testo di Hack100 © 2021-2023 Joe Carruthers, rilasciato con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (<https://creativecommons.org/licenses/by-sa/4.0/>). Le illustrazioni di Hack100 non sono incluse.
 
-Modifiche rispetto a Hack100: traduzione in italiano, con gli Specialisms rinominati Abilità, come nella tabella Abilità di FASER; i risultati delle prove sono allineati ai sei risultati dell'Oracolo di FASER, con Costo e Spiraglio al posto degli effetti liberi di critici e fallimenti; le procedure che richiedevano un arbitro (Abilità, costo dei Poteri, equipaggiamento) sono adattate al gioco in solitario; nuove sezioni Prova o Oracolo, Dal valore alla riga dell'Oracolo, Conversazione e Primo soccorso a sei risultati; i PNG usano i generatori di FASER; aggiunta la lancia alla tabella delle armi; esempi nuovi. Le regole opzionali dell'appendice di Hack100 non sono incluse.
+Modifiche rispetto a Hack100: traduzione in italiano, con gli Specialisms rinominati Abilità, come nella tabella Abilità di FASER; i risultati delle prove sono allineati ai sei risultati dell'Oracolo di FASER, con Costo e Spiraglio al posto degli effetti liberi di critici e fallimenti; le procedure che richiedevano un arbitro (Abilità, costo dei Poteri, equipaggiamento) sono adattate al gioco in solitario; nuove sezioni Prova o Oracolo, Dal valore alla riga dell'Oracolo, Conversazione e Primo soccorso a sei risultati; i PNG usano i generatori di FASER; aggiunta la lancia alla tabella delle armi; dimezzato il costo in Salute dell'Attacco magico; esempi nuovi. Le regole opzionali dell'appendice di Hack100 non sono incluse.
 
 FASERQuest usa l'Oracolo, la Complicazione, il Tono della conversazione, il Livello di Sfida e i generatori di **FASER**.
 
