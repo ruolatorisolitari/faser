@@ -1,0 +1,15 @@
+# Campione del trade dress: pagine vere, non il libro intero.
+title: FASER
+subtitle: "Framework per Avventure Solitarie Emergenti di Ruolo"
+author: Roberto Bisceglie
+year: 2026
+lang: it
+source: campione.md
+themes: [../temi]
+theme: faser
+trim: [6in, 9in]
+bleed: 0.125in
+credits: |
+  Testi: Roberto Bisceglie.
+license: |
+  Quest'opera è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).

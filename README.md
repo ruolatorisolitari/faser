@@ -1,20 +1,28 @@
 # FASER
 
-Sorgenti Markdown di **FASER**, l'emulatore di game master in italiano di
-Ruolatori Solitari, e dei suoi due manuali compagni.
+Sorgenti Markdown di **FASER 2.0**, l'emulatore di game master in italiano di
+Ruolatori Solitari. Un volume solo con tre manuali:
 
-| Titolo | Che cos'è | Sorgente | File libro |
-| --- | --- | --- | --- |
-| FASER | Framework per Avventure Solitarie Emergenti di Ruolo | `testi/faser.md` | `impaginazione/libri/faser.yml` |
-| FASERParty | Emulatore di giocatori per FASER | `testi/faserparty.md` | `impaginazione/libri/faserparty.yml` |
-| FASERQuest | Regolamento d100 per FASER | `testi/faserquest.md` | `impaginazione/libri/faserquest.yml` |
+| Manuale | Che cos'è | Sorgente |
+| --- | --- | --- |
+| FASER | Framework per Avventure Solitarie Emergenti di Ruolo | `testi/faser.md` |
+| FASERQuest | Regolamento d100 per FASER | `testi/faserquest.md` |
+| FASERParty | Emulatore di giocatori per FASER | `testi/faserparty.md` |
+
+Novità, riconoscimenti e licenza sono in `testi/appendici.md`.
 
 Lo stato di ogni titolo è in [catalogo.yml](catalogo.yml).
 
 ## Struttura
 
 - `testi/`: i sorgenti, uno per titolo. Sono la fonte di verità.
-- `impaginazione/libri/`: un file libro per titolo.
+- `impaginazione/libri/faser.yml`: il file libro del volume.
+- `impaginazione/TRADE-DRESS.md`: la veste grafica; il tema è in `impaginazione/temi/faser/`.
+- `impaginazione/arte/ART-HANDOFF.md`: brief per le illustrazioni, generate con
+  Seedream 5.5. `arte/prepara.py` le porta nel tema, a colori e in grigio.
+- `impaginazione/copertine/`: `fronte.py` compone il fronte, `stampa.py` la
+  copertina KDP completa (dorso calcolato dalle pagine), `quarta.yml` il testo
+  della quarta.
 - `docs/`: le pagine del sito, con il testo della versione 1.0.1 (docsify).
   `index.html`, `CNAME` e `.nojekyll` restano nella radice, da cui GitHub
   Pages pubblica il sito.
@@ -25,13 +33,12 @@ Lo stato di ogni titolo è in [catalogo.yml](catalogo.yml).
 
 ```sh
 pip install git+https://github.com/zeruhur/md-typst-book   # serve anche pandoc >= 3.1
-md-typst-book build impaginazione/libri/faser.yml           # PDF digitale
-md-typst-book build --print impaginazione/libri/faser.yml   # PDF di stampa
+md-typst-book build impaginazione/libri/faser.yml           # PDF digitale, a colori
+md-typst-book build --print impaginazione/libri/faser.yml   # PDF di stampa, in grigio
 ```
 
 Su GitHub, "Compila i libri" crea i PDF a ogni modifica dei testi e
-"Rilascio libro" li allega a una release. La veste grafica è quella neutra
-di md-typst-book, in attesa di un tema dedicato.
+"Rilascio libro" li allega a una release.
 
 ## Licenza
 

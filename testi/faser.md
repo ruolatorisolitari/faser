@@ -1,7 +1,7 @@
 ---
 title: "FASER"
 subtitle: "Framework per Avventure Solitarie Emergenti di Ruolo"
-version: "1.3"
+version: "2.0"
 ---
 
 # Introduzione
@@ -26,6 +26,14 @@ Un emulatore di GM comprende di solito:
 - **Procedure:** indicazioni su quando e come usare gli strumenti precedenti.
 
 FASER li contiene tutti: l'Oracolo nella Parte II, i generatori nella Parte IV, le procedure in tutto il testo.
+
+## Che cosa contiene questo volume
+
+- **FASER** è l'emulatore: le tecniche, l'Oracolo, il Tono della conversazione e i generatori. Basta da solo.
+- **FASERQuest** è un regolamento d100 leggero, che dà gli stessi sei risultati dell'Oracolo. Usalo se non hai già un regolamento preferito.
+- **FASERParty** simula i compagni del PG come se ognuno avesse un giocatore. Usalo se il PG non viaggia da solo.
+
+FASERQuest e FASERParty sono opzionali e indipendenti.
 
 ## Come usarlo
 
@@ -272,6 +280,8 @@ Tira 1d100 e leggi solo le unità.
 Se la lista a cui rimanda il risultato è vuota, crea una voce nuova. Per scegliere la voce, prendi la più pertinente o tira a caso (vedi Le liste). Per i dettagli usa i Presagi.
 
 Se usi l'Avanzamento degli Eventi (vedi Le liste), ogni Colpo di scena agisce anche su un contatore.
+
+{{< pagebreak >}}
 
 ## Presagi
 
@@ -2140,6 +2150,10 @@ Sì, ma e No, e: Costo. No, ma e Sì, e: Spiraglio.
 
 "La scena va come previsto?" Probabile (50/50 se la situazione è tesa). Sì: prevista. Risposta con "ma": alterata. No: interrotta, tira sul Colpo di scena.
 
+## Avanzamento degli Eventi
+
+Contatore da 0 a 5. A fine scena: +1 se la scena l'ha fatto avanzare; se avanza da solo, "L'Evento avanza?" Probabile (Sì o Sì, ma: +1; Sì, e: +2). Colpo di scena 6: +1; 7: -1; 8: si chiude; ogni altro Colpo di scena: +1 a un Evento che avanza da solo. A 5: scena decisiva.
+
 ## Complicazione e Colpo di scena
 
 Tira 1d100 e leggi le unità (0 vale 10).
@@ -2181,10 +2195,6 @@ Tira 1d100 e somma il modificatore dell'atteggiamento.
 | 81-93 | Estremo | Molto improbabile |
 | 94-00 | Epico | Quasi impossibile |
 
-## Avanzamento degli Eventi
-
-Contatore da 0 a 5. A fine scena: +1 se la scena l'ha fatto avanzare; se avanza da solo, "L'Evento avanza?" Probabile (Sì o Sì, ma: +1; Sì, e: +2). Colpo di scena 6: +1; 7: -1; 8: si chiude; ogni altro Colpo di scena: +1 a un Evento che avanza da solo. A 5: scena decisiva.
-
 # Scheda delle liste
 
 | N. | PNG | Eventi | Contatore | Luoghi |
@@ -2201,35 +2211,3 @@ Contatore da 0 a 5. A fine scena: +1 se la scena l'ha fatto avanzare; se avanza 
 | 10 |  |  |  |  |
 
 Per una voce a caso: tira 1d100 e leggi le unità (0 vale 10).
-
-# Novità della versione 1.3
-
-- **Oracolo:** fasce riscritte in un formato unico; la riga Improbabile è ora speculare a Probabile. I doppi, 00 compreso, danno un Colpo di scena che si aggiunge alla risposta.
-- **Complicazione:** riscritta. Ogni voce ha una lettura di Costo e una di Spiraglio, e la tabella serve sia per i risultati con "ma" sia per quelli con "e".
-- **Colpo di scena:** riscritto attorno alle liste di PNG, Eventi e Luoghi.
-- **Liste:** le liste ufficiali sono tre: PNG, Eventi, Luoghi.
-- **Tono della conversazione:** nuova procedura con un tiro, un modificatore di atteggiamento e sette toni definiti.
-- **Livello di Sfida:** ogni livello ha un significato e indica la riga dell'Oracolo da usare.
-- **Parte I:** nuove sezioni Le liste, Interpretare gli esiti casuali e Giocare in gruppo senza master; Separare personaggio e giocatore riscritta.
-- **Generatori:** tabelle generiche, valide in ogni ambientazione, con 100 voci diverse ciascuna. Nuove tabelle: Passato, Soprannome, Manierismo, Tana, Posta in gioco. Motivazione del PNG ora indica il perché dell'Obiettivo.
-- **Esempio di gioco:** nuovo, con tutte le procedure.
-- **Struttura:** quattro parti; Tono e Livello di Sfida passano nella Parte III.
-- **Testo:** Introduzione e Parte I riscritte in forma più breve, senza cambiare le tecniche.
-- **Nuove procedure:** Controllo della scena, Avanzamento degli Eventi (opzionale), Giocare in gruppo senza master, Avviare un'avventura, PNG rapido.
-- **Scheda riassuntiva e scheda delle liste** in fondo al manuale.
-
-# Riconoscimenti
-
-- FASER non esisterebbe senza **Mythic Game Master Emulator** di Tana Pigeon, capostipite degli emulatori moderni. Ne riprende alcune idee: la domanda chiusa con una scala di probabilità, gli eventi casuali sui doppi, le tabelle di parole da combinare. Nessun testo o tabella di Mythic è riprodotto.
-- **UNE, The Universal NPC Emulator** di Zach Best ha ispirato l'idea di un tono della conversazione legato all'atteggiamento del PNG. La procedura e le tabelle di FASER sono originali.
-- **MUNE, The Madey Upy Namey Emulator** ha ispirato alcune idee. Nessun testo o tabella è riprodotto.
-- La procedura "Interrogare l'Oracolo" è adattata da **Ironsworn** di Shawn Tomkin ([www.ironswornrpg.com](http://www.ironswornrpg.com)), rilasciato con licenza Creative Commons Attribuzione 4.0 Internazionale (<https://creativecommons.org/licenses/by/4.0/>).
-- Parte dei testi della Parte I è ripresa e adattata dai miei testi *GDR Solitario: Guida Pratica* e *Giochi di Ruolo Solitari: una breve introduzione*.
-
-Un ringraziamento speciale al gruppo Telegram dei Ruolatori Solitari (<https://t.me/ruolatorisolitari>) per il supporto, i suggerimenti e il costante feedback.
-
-# Licenza
-
-© 2023-2026 Roberto Bisceglie. Quest'opera è rilasciata con licenza Creative Commons Attribuzione - Condividi allo stesso modo 4.0 Internazionale. Per leggere una copia della licenza visita creativecommons.org/licenses/by-sa/4.0/.
-
-Cerchi altri appassionati con cui confrontarti? Unisciti al gruppo Ruolatori Solitari: t.me/ruolatorisolitari

@@ -1,0 +1,17 @@
+# Testo della quarta di copertina di FASER 2.0.
+titolo: "Giocare di ruolo senza game master."
+apertura: "FASER è stato il primo emulatore di game master italiano rilasciato con licenza aperta. Risponde alle domande sul mondo, muove i PNG e porta la storia dove non l’avresti portata da solo. È per chi gioca in solitario e per i gruppi senza master, con qualsiasi regolamento."
+introduzione: "La versione 2.0 raccoglie tre manuali:"
+manuali:
+  - id: faser
+    nome: FASER
+    testo: "L’Oracolo a sei risultati, i Colpi di scena, le tecniche di gioco e trenta tabelle da 100 voci per PNG, luoghi, creature e avventure."
+  - id: faserquest
+    nome: FASERQuest
+    testo: "Un regolamento d100 leggero che parla la stessa lingua dell’Oracolo, se non ne hai già uno preferito."
+  - id: faserparty
+    nome: FASERParty
+    testo: "Compagni che accettano, discutono e fanno di testa loro, come se ognuno avesse un giocatore."
+chiusura: "Serve solo un dado percentuale."
+sostegno: "Con l’acquisto di questo volume sostieni Ruolatori Solitari, un gruppo senza scopo di lucro dedicato ai giocatori di ruolo solitari."
+contatto: "t.me/ruolatorisolitari"
