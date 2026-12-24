@@ -23,6 +23,7 @@ Lo stato di ogni titolo è in [catalogo.yml](catalogo.yml).
 - `impaginazione/copertine/`: `fronte.py` compone il fronte, `stampa.py` la
   copertina KDP completa (dorso calcolato dalle pagine), `quarta.yml` il testo
   della quarta.
+- `impaginazione/formati/`: crea PDF, EPUB, ODT e SRD in Markdown da scaricare.
 - `sito/`: il sito Quarto, generato da `testi/` (vedi `sito/README.md`).
   GitHub Pages lo pubblica dal ramo `gh-pages`.
 - `archivio/1.0.1/`: il testo unico e l'ODT della versione 1.0.1.

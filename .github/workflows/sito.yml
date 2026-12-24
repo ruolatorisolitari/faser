@@ -1,13 +1,13 @@
 # Sito faser.ruolatorisolitari.it: Quarto genera le pagine da testi/.
-# Nelle PR compila soltanto; su main pubblica nel ramo gh-pages.
+# Crea anche PDF, EPUB, ODT e Markdown da scaricare. Nelle PR compila soltanto; su main pubblica nel ramo gh-pages.
 name: Sito
 
 on:
   push:
     branches: [main]
-    paths: ["testi/**", "sito/**", ".github/workflows/sito.yml"]
+    paths: ["testi/**", "sito/**", "impaginazione/**", ".github/workflows/sito.yml"]
   pull_request:
-    paths: ["testi/**", "sito/**", ".github/workflows/sito.yml"]
+    paths: ["testi/**", "sito/**", "impaginazione/**", ".github/workflows/sito.yml"]
   workflow_dispatch:
 
 concurrency:
@@ -24,6 +24,14 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: 1.6.42
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Crea i file da scaricare
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q pandoc poppler-utils
+          pip install pyyaml "git+https://github.com/zeruhur/md-typst-book"
+          python impaginazione/formati/formati.py
       - name: Compila
         run: quarto render sito
       - uses: actions/upload-artifact@v4

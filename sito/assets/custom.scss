@@ -113,6 +113,11 @@ $notte: #1b2a3d, #2b4a63, #3f7087, #9cc3cf, #ffe99a, #ffe400;
   h3 a { text-decoration: none !important; }
   h3 a::after { content: ""; position: absolute; inset: 0; }
 }
+.formati p { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+.dentro .formati a { display: block; padding: .9rem 1rem; background: var(--riga); border: 2px solid var(--segno); color: inherit !important; text-decoration: none !important; line-height: 1.35;
+  strong { display: block; font-family: "Passion One", sans-serif; font-weight: 400; font-size: 1.35rem; color: var(--segno); }
+  &:is(:hover, :focus-visible) { background: var(--segno); color: var(--carta) !important; strong { color: inherit; } }
+}
 .casa .corpo { padding-bottom: 3rem; }
 .crediti { font-size: .85rem; opacity: .8; }
 @media (max-width: 767px) {
